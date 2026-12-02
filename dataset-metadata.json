@@ -1,9 +1,9 @@
 {
   "title": "Witnessed Meteorite Falls - NASA Catalog",
   "id": "lucassteuber/witnessed-meteorite-falls-nasa",
-  "licenses": [{"name": "CC0-1.0"}],
+  "licenses": [],
   "subtitle": "1,097 meteorites observed falling to Earth (1688-2013)",
-  "description": "NASA meteorite catalog filtered to 1,097 witnessed falls with classifications and recorded years from 1688 to 2013. Dates have year-only precision; 19 years are missing. Mass and country are null throughout, and one location uses a (0, 0) placeholder. The file contains no trajectories or measurements of sample condition.",
+  "description": "NASA meteorite catalog filtered to 1,097 witnessed falls with classifications and recorded years from 1688 to 2013. Dates have year-only precision; 19 years are missing. Mass and country are null throughout, and one location uses a (0, 0) placeholder. The file contains no trajectories or measurements of sample condition. Source data redistribution rights are unresolved. CC0 applies only to the compiler's own rights; no dataset-wide license is declared pending documented upstream terms or permission. See LICENSE.md.",
   "isPrivate": false,
   "keywords": [
     "meteorites",

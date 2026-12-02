@@ -1,5 +1,4 @@
 ---
-license: cc0-1.0
 task_categories:
   - feature-extraction
 language:
@@ -72,4 +71,4 @@ To explore the notebook, open `demo_notebook.ipynb` in Jupyter with a Python 3 k
 
 ## License
 
-I dedicate my rights in this compilation under CC0 1.0. The data comes from the third-party Meteoritical Bulletin through NASA; upstream redistribution terms have not been verified. See [LICENSE.md](LICENSE.md).
+I dedicate my rights in this compilation under CC0 1.0. The data comes from the third-party Meteoritical Bulletin through NASA; upstream redistribution terms have not been verified. The dataset is not cleared for redistribution until applicable upstream terms or permission are documented. The card omits a dataset-wide license declaration while those rights remain unresolved. See [LICENSE.md](LICENSE.md).

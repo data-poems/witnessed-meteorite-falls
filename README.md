@@ -1,5 +1,4 @@
 ---
-license: cc0-1.0
 task_categories:
   - feature-extraction
 language:
@@ -128,7 +127,7 @@ by_century = df.groupby('century').size()
 
 Data from the Meteoritical Bulletin by way of NASA's Open Data Portal. The portal page it came from (data.nasa.gov/dataset/meteorite-landings) is no longer online.
 
-I dedicate my rights in this compilation under CC0 1.0. That dedication does not establish redistribution rights for the third-party source data; its upstream terms have not been verified. See [LICENSE.md](LICENSE.md).
+I dedicate my rights in this compilation under CC0 1.0. That dedication does not establish redistribution rights for the third-party source data; its upstream terms have not been verified. The dataset is not cleared for redistribution until applicable upstream terms or permission are documented. The card and metadata omit a dataset-wide license declaration while those rights remain unresolved. See [LICENSE.md](LICENSE.md).
 
 ## Distribution
 
@@ -144,7 +143,7 @@ I dedicate my rights in this compilation under CC0 1.0. That dedication does not
   "name": "Witnessed Meteorite Falls - NASA Catalog",
   "description": "1,097 witnessed meteorite falls with classifications and recorded years from 1688 to 2013. Dates have year-only precision; 19 years are missing. Mass and country are null throughout, and one location uses a (0, 0) placeholder.",
   "url": "https://huggingface.co/datasets/lukeslp/witnessed-meteorite-falls",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "conditionsOfAccess": "Source data redistribution rights are unresolved. CC0 applies only to the compiler's own rights; see LICENSE.md.",
   "creator": {
     "@type": "Person",
     "name": "Luke Steuber",

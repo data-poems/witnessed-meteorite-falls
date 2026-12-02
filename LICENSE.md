@@ -1,12 +1,14 @@
 # License Information
 
-## Public Domain (CC0 1.0)
+## Compilation Rights (CC0 1.0)
 
 I dedicate my rights in this compilation under **CC0 1.0 Universal (Public Domain Dedication)**.
 
 ### Source Data License
 
 The underlying third-party data comes from the **Meteoritical Bulletin** through the **NASA Open Data Portal**. Its upstream redistribution terms have not been verified. NASA's distribution of the data does not by itself establish that the underlying material is a U.S. government work.
+
+No supporting upstream license text or redistribution permission is included in this repository. The source link below identifies provenance, not a grant of rights. Redistribution rights for the source data remain unresolved until applicable upstream terms or permission are documented; the compilation dedication does not clear the dataset for redistribution.
 
 ### What This Means
 
