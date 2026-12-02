@@ -3,7 +3,7 @@
   "id": "lucassteuber/witnessed-meteorite-falls-nasa",
   "licenses": [{"name": "CC0-1.0"}],
   "subtitle": "1,097 meteorites observed falling to Earth (1688-2013)",
-  "description": "NASA meteorite catalog filtered to witnessed falls only. Unlike discovered meteorites, witnessed falls have documented fall dates, trajectories, and fresh samples uncontaminated by terrestrial weathering.",
+  "description": "NASA meteorite catalog filtered to 1,097 witnessed falls with classifications and recorded years from 1688 to 2013. Dates have year-only precision; 19 years are missing. Mass and country are null throughout, and one location uses a (0, 0) placeholder. The file contains no trajectories or measurements of sample condition.",
   "isPrivate": false,
   "keywords": [
     "meteorites",

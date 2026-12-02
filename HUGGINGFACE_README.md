@@ -15,32 +15,44 @@ tags:
   - planetary-science
 pretty_name: Witnessed Meteorite Falls - NASA Catalog
 size_categories:
-  - n<1K
+  - 1K<n<10K
 ---
 
 # Witnessed Meteorite Falls - NASA Catalog
 
 1,097 meteorites observed falling to Earth (1688-2013)
 
-NASA meteorite catalog filtered to witnessed falls only. Unlike discovered meteorites, witnessed falls have documented fall dates, trajectories, and fresh samples uncontaminated by terrestrial weathering.
+NASA meteorite catalog filtered to witnessed falls only. The file contains classifications, fall years, and locations, with the missing values described below. It contains no trajectories or measurements of sample condition.
 
 ## Dataset Structure
 
 See `demo_notebook.ipynb` for data exploration examples.
 
+- The local data file is `witnessed_meteorite_falls.json` and contains 1,097 records.
+- `date` stores a year as January 1, not an exact fall date. Nineteen records have no year.
+- `mass_g` and `country` are null in every record, so the notebook skips mass statistics and rankings.
+- Mason Gully has both `latitude` and `longitude` set to `0` as a missing-location placeholder; exclude that pair from geographic analysis.
+
 ## Usage
+
+The hosted loading example requires the `datasets` Python package and network access. The local loading example uses only Python's standard library. Run local examples from the repository root.
 
 ```python
 from datasets import load_dataset
 
 # Load the dataset
 dataset = load_dataset("lukeslp/witnessed-meteorite-falls")
+```
 
-# Or load from local files
+Or load the local file:
+
+```python
 import json
-with open('data.json') as f:
+with open('witnessed_meteorite_falls.json') as f:
     data = json.load(f)
 ```
+
+To explore the notebook, open `demo_notebook.ipynb` in Jupyter with a Python 3 kernel and `pandas`, `matplotlib`, and `numpy` available.
 
 ## Citation
 
@@ -56,15 +68,8 @@ with open('data.json') as f:
 
 ## Distribution
 
-- **GitHub**: [lukeslp/witnessed-meteorite-falls](https://github.com/lukeslp/witnessed-meteorite-falls)
-
-## Author
-
-**Luke Steuber**
-- Website: [lukesteuber.com](https://lukesteuber.com)
-- Bluesky: [@lukesteuber.com](https://bsky.app/profile/lukesteuber.com)
-- Email: luke@lukesteuber.com
+- **GitHub**: [data-poems/witnessed-meteorite-falls](https://github.com/data-poems/witnessed-meteorite-falls)
 
 ## License
 
-CC0-1.0
+I dedicate my rights in this compilation under CC0 1.0. The data comes from the third-party Meteoritical Bulletin through NASA; upstream redistribution terms have not been verified. See [LICENSE.md](LICENSE.md).

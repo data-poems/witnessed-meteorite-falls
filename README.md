@@ -30,6 +30,8 @@ dataset_info:
       dtype: string
     - name: date
       dtype: string
+    - name: country
+      dtype: string
     - name: mass_g
       dtype: float64
     - name: meteorite_class
@@ -49,12 +51,12 @@ dataset_info:
 
 - 1,097 witnessed falls (not discovered finds)
 - 325 years of documented observations
-- Fall year and location for each
+- Fall years and locations, with the missing values described below
 - Petrologic classifications
 
 ## Witnessed vs Found
 
-Most meteorites are "finds", discovered long after they landed. Witnessed falls make up about 3% of the catalog. Scientists value them because the fall was seen, so the date is known and the rock was collected before weather could alter it.
+Most meteorites are "finds", discovered long after they landed. Witnessed falls make up about 3% of the catalog. This file records fall years, not exact dates, and contains no trajectories or measurements of sample condition.
 
 ## Filtering Criteria
 
@@ -89,6 +91,7 @@ Most meteorites are "finds", discovered long after they landed. Witnessed falls 
 
 - This file holds a year, not a day. `date` is that year written as January 1, and 19 records have no year.
 - `mass_g` and `country` are empty in every record. For masses, use the [large meteorites dataset](https://huggingface.co/datasets/lukeslp/large-meteorites), which keeps them for specimens of 1 kg and up.
+- Mason Gully has both `latitude` and `longitude` set to `0` as a missing-location placeholder. Exclude that pair from geographic analysis.
 
 ## Notable Witnessed Falls
 
@@ -98,6 +101,10 @@ Most meteorites are "finds", discovered long after they landed. Witnessed falls 
 - Chelyabinsk (2013): Russia, largest airburst since Tunguska
 
 ## Usage
+
+Run the Python example below from the repository root with Python 3 and `pandas` available.
+
+For the full exploration, open `demo_notebook.ipynb` in Jupyter with a Python 3 kernel. Its imports require `pandas`, `matplotlib`, and `numpy`. Mass statistics and rankings are skipped because all masses are null; temporal plots omit missing years, and the map omits the `(0, 0)` placeholder.
 
 ```python
 import json
@@ -113,13 +120,15 @@ print(f"Total witnessed falls: {len(df):,}")
 carbonaceous = df[df['meteorite_class'].str.startswith('C', na=False)]
 
 # Falls by century
-df['century'] = (pd.to_datetime(df['date']).dt.year // 100) * 100
+df['century'] = (pd.to_datetime(df['date'], errors='coerce').dt.year // 100) * 100
 by_century = df.groupby('century').size()
 ```
 
 ## Source & License
 
-Public domain (U.S. government work). Data from the Meteoritical Bulletin by way of NASA's Open Data Portal. The portal page it came from (data.nasa.gov/dataset/meteorite-landings) is no longer online.
+Data from the Meteoritical Bulletin by way of NASA's Open Data Portal. The portal page it came from (data.nasa.gov/dataset/meteorite-landings) is no longer online.
+
+I dedicate my rights in this compilation under CC0 1.0. That dedication does not establish redistribution rights for the third-party source data; its upstream terms have not been verified. See [LICENSE.md](LICENSE.md).
 
 ## Distribution
 
@@ -133,7 +142,7 @@ Public domain (U.S. government work). Data from the Meteoritical Bulletin by way
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Witnessed Meteorite Falls - NASA Catalog",
-  "description": "1,097 meteorites observed falling to Earth from 1688 to 2013. Witnessed falls are scientifically valuable due to minimal contamination and known fall dates.",
+  "description": "1,097 witnessed meteorite falls with classifications and recorded years from 1688 to 2013. Dates have year-only precision; 19 years are missing. Mass and country are null throughout, and one location uses a (0, 0) placeholder.",
   "url": "https://huggingface.co/datasets/lukeslp/witnessed-meteorite-falls",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "creator": {

@@ -2,19 +2,20 @@
 
 ## Public Domain (CC0 1.0)
 
-This dataset is released under **CC0 1.0 Universal (Public Domain Dedication)**.
+I dedicate my rights in this compilation under **CC0 1.0 Universal (Public Domain Dedication)**.
 
 ### Source Data License
 
-The underlying data comes from **NASA Meteoritical Bulletin**, which is a U.S. Government work and in the public domain under Title 17, Section 105 of the United States Code.
+The underlying third-party data comes from the **Meteoritical Bulletin** through the **NASA Open Data Portal**. Its upstream redistribution terms have not been verified. NASA's distribution of the data does not by itself establish that the underlying material is a U.S. government work.
 
 ### What This Means
 
-**You are free to:**
+For rights I hold and dedicate under CC0, **you are free to:**
+
 - Share: Copy and redistribute the material in any medium or format
 - Adapt: Remix, transform, and build upon the material for any purpose, even commercially
 
-**No conditions:** You do not need to give attribution (though it is appreciated).
+**No conditions on my dedicated rights:** You do not need to give attribution (though it is appreciated). This dedication does not grant rights held by third parties or resolve the source data's redistribution terms.
 
 ### Recommended Citation
 
